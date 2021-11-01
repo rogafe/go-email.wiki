@@ -1,4 +1,4 @@
-# How to use gmail
+# How to with gmail
 
 1. Create a project on [Google console](https://console.cloud.google.com/).
 2. Go inside API and services.
