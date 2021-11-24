@@ -1,1 +1,0 @@
-# How to use O365 with go-email
